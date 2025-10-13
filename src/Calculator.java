@@ -13,26 +13,7 @@ public class Calculator {
         return new Body(combinedMasses, numerator_temp/combinedMasses);
     }
 
-    int heatForOneDegree(Body body){
-        if (isWater(body)) {
-            return body.massKg * 4200;
-        }
-        return body.massKg * 2100;
-    }
 
-    int heatForMelt(Body body){
-        if (isIce(body)) {
-            return body.massKg*334000;
-        }
-        return 0;
-    }
-
-    boolean isWater(Body body){
-        return body.temperatureC > 0;
-    }
-    boolean isIce(Body body){
-        return body.temperatureC < 0;
-    }
     /*
     Data:
     Specific heat capacity of water = 4200 J/kgK
